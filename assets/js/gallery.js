@@ -408,14 +408,4 @@
     });
     applyFilter();
   }
-
-  /* Hero slider between the sculpt and the textured sword */
-
-  const compare = document.querySelector("[data-compare]");
-  if (compare) {
-    const input = compare.querySelector("input");
-    const update = () => compare.style.setProperty("--v", input.value / 100);
-    input.addEventListener("input", update);
-    update();
-  }
 })();
