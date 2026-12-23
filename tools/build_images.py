@@ -1,11 +1,11 @@
-"""Makes small, fast WebP copies of the artwork in images/ for the site to show.
+"""Makes small, fast WebP copies of the artwork in assets/img/originals/ for the site to show.
 
-Your originals in images/ are only read, never changed. Run this after adding artwork:
+Your originals are only read, never changed. Run this after adding artwork:
 
     pip install pillow
     python tools/build_images.py
 
-It writes the copies to assets/img/work/ and their sizes to data/images.js.
+It writes the copies to the matching folders in assets/img/web/ and their sizes to data/images.js.
 Copies that are already up to date are skipped.
 """
 
@@ -17,20 +17,19 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = ROOT / "images"
-OUTPUT = ROOT / "assets" / "img" / "work"
+SOURCE = ROOT / "assets" / "img" / "originals"
+OUTPUT = ROOT / "assets" / "img" / "web"
 MANIFEST = ROOT / "data" / "images.js"
 
-FOLDERS = ["2D/large", "3D/large", "GraphicDesign/large", "Websites/thumb", "Work"]
 EXTENSIONS = {".jpg", ".jpeg", ".png", ".gif", ".webp"}
 WIDTHS = [480, 960]
 QUALITY = 80
 
 
 def slugify(path):
-    name = path.relative_to(SOURCE).with_suffix("").as_posix()
-    name = name.replace("/large/", "/").replace("/thumb/", "/")
-    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    """Turns "3d/Ship 02.jpg" into "3d/ship-02", so copies sit in the same folders as originals."""
+    parts = path.relative_to(SOURCE).with_suffix("").parts
+    return "/".join(re.sub(r"[^a-z0-9]+", "-", part.lower()).strip("-") for part in parts)
 
 
 def build(path):
@@ -50,6 +49,7 @@ def build(path):
             resized = image.convert("RGBA" if has_alpha else "RGB")
             if target != width:
                 resized = resized.resize((target, round(height * target / width)), Image.LANCZOS)
+            copy.parent.mkdir(parents=True, exist_ok=True)
             resized.save(copy, "WEBP", quality=QUALITY, method=5)
 
     key = path.relative_to(SOURCE).as_posix()
@@ -60,8 +60,7 @@ def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     files = [
         file
-        for folder in FOLDERS
-        for file in sorted((SOURCE / folder).iterdir())
+        for file in sorted(SOURCE.rglob("*"))
         if file.suffix.lower() in EXTENSIONS
     ]
 

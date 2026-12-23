@@ -19,14 +19,17 @@ Portfolio/
 ├── data/
 │   ├── work.js           ★ Every project. This is the file you'll edit most
 │   └── images.js         Picture sizes, written by the image tool
-├── images/               Original artwork
 ├── downloads/            Resume PDF and the magazine feature
 ├── assets/
 │   ├── css/site.css      All styling. Colors are at the top
 │   ├── js/layout.js      Header, contact band and footer
 │   ├── js/gallery.js     Galleries, filter and picture viewer
 │   ├── fonts/            Oxanium and Sora, with their licenses
-│   └── img/              Web-sized pictures. work/ is written by the image tool
+│   └── img/
+│       ├── originals/    Full-size artwork, in a folder per type: 3d, 2d, comics, graphic-design…
+│       ├── web/          Small, fast copies in matching folders, written by the image tool
+│       ├── arcade/       Gaby's Arcade logo and game pictures
+│       └── site/         Logo, portrait and the picture shown when the site is shared
 ├── icon/                 Site icons
 └── tools/build_images.py Makes the web-sized pictures
 ```
@@ -41,7 +44,7 @@ Then open <http://localhost:8000/>.
 
 ## Add artwork
 
-1. Put the full-size picture in `images/2D/large/`, `images/3D/large/` or `images/GraphicDesign/large/`.
+1. Put the full-size picture in the folder that fits inside `assets/img/originals/`, such as `3d/`, `2d/` or `graphic-design/`.
 2. Add a project to `data/work.js`:
 
    ```js
@@ -52,8 +55,8 @@ Then open <http://localhost:8000/>.
      note: "Model and textures",
      alt: "Llama in a space suit floating past the moon.",
      images: [
-       "3D/large/Space Llama 01.jpg",
-       { src: "3D/large/Space Llama 02.jpg", caption: "Texture maps" },
+       "3d/Space Llama 01.jpg",
+       { src: "3d/Space Llama 02.jpg", caption: "Texture maps" },
      ],
    },
    ```

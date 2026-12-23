@@ -29,11 +29,11 @@
   // A picture the image tool hasn't processed yet still shows, using the original file.
   function describe(entry) {
     const { src, caption = "" } = typeof entry === "string" ? { src: entry } : entry;
-    const original = `images/${encodePath(src)}`;
+    const original = `assets/img/originals/${encodePath(src)}`;
     const size = sizes[src];
     if (!size) return { caption, original, small: original, large: original, srcset: "", width: 0, height: 0 };
 
-    const copy = (width) => `assets/img/work/${size.slug}-${width}.webp`;
+    const copy = (width) => `assets/img/web/${size.slug}-${width}.webp`;
     return {
       caption,
       original,

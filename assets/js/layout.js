@@ -27,7 +27,7 @@
 
   const brand = `
     <a class="brand" href="index.html" aria-label="Gaby Garcia home">
-      <img src="assets/img/gg-mark.svg" width="54" height="38" alt="">
+      <img src="assets/img/site/gg-mark.svg" width="54" height="38" alt="">
       <span class="brand-name">Gaby <span class="brand-accent">Garcia</span></span>
     </a>`;
 

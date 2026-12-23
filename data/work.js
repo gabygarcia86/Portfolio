@@ -13,7 +13,8 @@
  *   title        Shown under the picture.
  *   note         Optional: what you did, or who else worked on it.
  *   alt          Describes the first picture for people who can't see it.
- *   images       One or more pictures, as paths inside images/. The first is the cover.
+ *   images       One or more pictures, as paths inside
+ *                assets/img/originals/. The first is the cover.
  *                Use { src, caption } to give a picture its own caption.
  *   focus        Optional: the part of the cover to keep when phones crop it square, such as
  *                "bottom". The top is kept otherwise.
@@ -66,11 +67,11 @@ window.PORTFOLIO = {
       note: "Model and textures",
       alt: "Weathered green fighter ship with swept wings and wingtip cannons, seen from above.",
       images: [
-        "3D/large/Ship 02.jpg",
-        "3D/large/Ship 03.jpg",
-        "3D/large/Ship 01.jpg",
-        { src: "3D/large/Ship 04.jpg", caption: "Untextured model" },
-        { src: "3D/large/Ship 05.jpg", caption: "Texture maps" },
+        "3d/Ship 02.jpg",
+        "3d/Ship 03.jpg",
+        "3d/Ship 01.jpg",
+        { src: "3d/Ship 04.jpg", caption: "Untextured model" },
+        { src: "3d/Ship 05.jpg", caption: "Texture maps" },
       ],
     },
     {
@@ -80,11 +81,11 @@ window.PORTFOLIO = {
       note: "Model and textures",
       alt: "Steampunk rifle with a wooden stock, worn blue metal and glowing cyan panels.",
       images: [
-        "3D/large/Steampunk Assault Rifle 04.jpg",
-        "3D/large/Steampunk Assault Rifle 03.jpg",
-        { src: "3D/large/Steampunk Assault Rifle 01.jpg", caption: "Untextured model" },
-        { src: "3D/large/Steampunk Assault Rifle 02.jpg", caption: "Untextured model" },
-        { src: "3D/large/Steampunk Assault Rifle 05.jpg", caption: "Texture maps" },
+        "3d/Steampunk Assault Rifle 04.jpg",
+        "3d/Steampunk Assault Rifle 03.jpg",
+        { src: "3d/Steampunk Assault Rifle 01.jpg", caption: "Untextured model" },
+        { src: "3d/Steampunk Assault Rifle 02.jpg", caption: "Untextured model" },
+        { src: "3d/Steampunk Assault Rifle 05.jpg", caption: "Texture maps" },
       ],
     },
     {
@@ -94,11 +95,11 @@ window.PORTFOLIO = {
       note: "Sculpt, model and textures",
       alt: "Curved fantasy sword with a carved stone blade and a leather-wrapped grip.",
       images: [
-        "3D/large/Stone Sword 03.jpg",
-        { src: "3D/large/Stone Sword 01.jpg", caption: "Untextured sculpt" },
-        { src: "3D/large/Stone Sword 02.jpg", caption: "Grip detail" },
-        { src: "3D/large/Stone Sword 05.jpg", caption: "Untextured grip" },
-        { src: "3D/large/Stone Sword 04.jpg", caption: "Texture maps" },
+        "3d/Stone Sword 03.jpg",
+        { src: "3d/Stone Sword 01.jpg", caption: "Untextured sculpt" },
+        { src: "3d/Stone Sword 02.jpg", caption: "Grip detail" },
+        { src: "3d/Stone Sword 05.jpg", caption: "Untextured grip" },
+        { src: "3d/Stone Sword 04.jpg", caption: "Texture maps" },
       ],
     },
     {
@@ -107,35 +108,35 @@ window.PORTFOLIO = {
       title: "Artillery Cannon",
       note: "Model and textures",
       alt: "Heavy twin-barrel artillery cannon on a round armored base.",
-      images: ["3D/large/Artillery Cannon 01.jpg", { src: "3D/large/Artillery Cannon 02.jpg", caption: "Texture maps" }],
+      images: ["3d/Artillery Cannon 01.jpg", { src: "3d/Artillery Cannon 02.jpg", caption: "Texture maps" }],
     },
     {
       id: "cod-remake",
       discipline: "3d",
       title: "Call of Duty Level Remake",
       alt: "First-person view of a wooden bunker with a red power switch and electric blue beams in the doorway.",
-      images: ["3D/large/Call of Duty Level Remake 01.jpg", "3D/large/Call of Duty Level Remake 02.jpg"],
+      images: ["3d/Call of Duty Level Remake 01.jpg", "3d/Call of Duty Level Remake 02.jpg"],
     },
     {
       id: "totem-pole",
       discipline: "3d",
       title: "Totem Pole",
       alt: "Carved and painted totem pole shown from the front, side and back.",
-      images: ["3D/large/Totem Pole.jpg"],
+      images: ["3d/Totem Pole.jpg"],
     },
     {
       id: "steampunk-train",
       discipline: "3d",
       title: "Steampunk Train",
       alt: "Untextured model of an ornate steam locomotive seen from the side.",
-      images: ["3D/large/Steampunk Train.jpg"],
+      images: ["3d/Steampunk Train.jpg"],
     },
     {
       id: "steampunk-turret",
       discipline: "3d",
       title: "Steampunk Turret",
       alt: "Untextured steampunk turret with an armored shield, shown from the front and back.",
-      images: ["3D/large/Steampunk Turret 02.jpg", { src: "3D/large/Steampunk Turret 01.jpg", caption: "Gear detail" }],
+      images: ["3d/Steampunk Turret 02.jpg", { src: "3d/Steampunk Turret 01.jpg", caption: "Gear detail" }],
     },
     {
       id: "cell-phone",
@@ -144,10 +145,10 @@ window.PORTFOLIO = {
       note: "Model and render",
       alt: "Silver phone with its keyboard slid open.",
       images: [
-        "3D/large/Cell Phone 03.jpg",
-        "3D/large/Cell Phone 01.jpg",
-        "3D/large/Cell Phone 02.jpg",
-        "3D/large/Cell Phone 04.jpg",
+        "3d/Cell Phone 03.jpg",
+        "3d/Cell Phone 01.jpg",
+        "3d/Cell Phone 02.jpg",
+        "3d/Cell Phone 04.jpg",
       ],
     },
     {
@@ -156,7 +157,7 @@ window.PORTFOLIO = {
       title: "Switchblade Knife",
       note: "High-poly model",
       alt: "Green-handled folding knife shown open and closed.",
-      images: ["3D/large/Switch Blade Knife 02.jpg", "3D/large/Switch Blade Knife 01.jpg"],
+      images: ["3d/Switch Blade Knife 02.jpg", "3d/Switch Blade Knife 01.jpg"],
     },
     {
       id: "ray-gun",
@@ -164,14 +165,14 @@ window.PORTFOLIO = {
       title: "Ray Gun",
       note: "Quick, simple model",
       alt: "Untextured retro ray gun with coils along the barrel.",
-      images: ["3D/large/Ray Gun.jpg"],
+      images: ["3d/Ray Gun.jpg"],
     },
     {
       id: "chicken-cannon",
       discipline: "3d",
       title: "Chicken Cannon",
       alt: "Metal cannon with a red seat, mounted on a round ribbed base.",
-      images: ["3D/large/Chicken Cannon.jpg"],
+      images: ["3d/Chicken Cannon.jpg"],
     },
     {
       id: "alligator-snake",
@@ -179,7 +180,7 @@ window.PORTFOLIO = {
       title: "Scales, Tails & Teeth",
       note: "Logo made in 3D",
       alt: "Alligator skull with a snake winding through its open jaws.",
-      images: ["3D/large/Alligator Snake.jpg"],
+      images: ["3d/Alligator Snake.jpg"],
     },
     {
       id: "sewer",
@@ -187,14 +188,14 @@ window.PORTFOLIO = {
       title: "Modular Sewer",
       note: "Environment pieces",
       alt: "Untextured sewer wall with pipes, valves and a round hatch.",
-      images: ["3D/large/Sewer.jpg"],
+      images: ["3d/Sewer.jpg"],
     },
     {
       id: "scifi-couch",
       discipline: "3d",
       title: "Modular Sci-Fi Couch",
       alt: "Long curved couch with cream cushions and a paneled base.",
-      images: ["3D/large/Scifi Couch.jpg"],
+      images: ["3d/Scifi Couch.jpg"],
     },
     {
       id: "cartoon-level",
@@ -202,21 +203,21 @@ window.PORTFOLIO = {
       title: "Cartoon Level",
       note: "Kitchen environment",
       alt: "Stylized green kitchen with crooked wooden cabinets.",
-      images: ["3D/large/Cartoon Level.jpg"],
+      images: ["3d/Cartoon Level.jpg"],
     },
     {
       id: "lightsaber",
       discipline: "3d",
       title: "Lightsaber",
       alt: "Chrome lightsaber with a lit blue-white blade.",
-      images: ["3D/large/Lightsaber.jpg"],
+      images: ["3d/Lightsaber.jpg"],
     },
     {
       id: "pokeball",
       discipline: "3d",
       title: "Gotta Catch ’Em All!",
       alt: "Glossy red and white Poké Balls on a white floor.",
-      images: ["3D/large/Pokeball.jpg"],
+      images: ["3d/Pokeball.jpg"],
     },
     {
       id: "robot-toy",
@@ -224,7 +225,7 @@ window.PORTFOLIO = {
       title: "Robot Toy",
       note: "Textures and materials only",
       alt: "Blue tin toy robot with red feet.",
-      images: ["3D/large/Robot.jpg"],
+      images: ["3d/Robot.jpg"],
     },
     {
       id: "diving-helmet",
@@ -232,7 +233,7 @@ window.PORTFOLIO = {
       title: "Diving Helmet",
       note: "Textures and materials only",
       alt: "Aged brass diving helmet with a round window.",
-      images: ["3D/large/Helmet.jpg"],
+      images: ["3d/Helmet.jpg"],
     },
     {
       id: "oil-cans",
@@ -240,7 +241,7 @@ window.PORTFOLIO = {
       title: "Oil Cans",
       note: "Textures and materials only",
       alt: "Row of five rusty vintage motor oil cans.",
-      images: ["3D/large/Oil Cans.jpg"],
+      images: ["3d/Oil Cans.jpg"],
     },
     {
       id: "samurai-sword",
@@ -248,7 +249,7 @@ window.PORTFOLIO = {
       title: "Samurai Sword",
       note: "Textures and materials only",
       alt: "Samurai sword in a dark wooden sheath.",
-      images: ["3D/large/Samurai Sword.jpg"],
+      images: ["3d/Samurai Sword.jpg"],
     },
     {
       id: "baseball",
@@ -256,28 +257,28 @@ window.PORTFOLIO = {
       title: "Baseball",
       note: "Textures and materials only",
       alt: "Scuffed old baseball with red stitching.",
-      images: ["3D/large/Baseball.jpg"],
+      images: ["3d/Baseball.jpg"],
     },
     {
       id: "cuckoo-clock",
       discipline: "3d",
       title: "Cuckoo Clock",
       alt: "Untextured cuckoo clock with a pitched roof and hanging weights.",
-      images: ["3D/large/Cuckoo Clock.jpg"],
+      images: ["3d/Cuckoo Clock.jpg"],
     },
     {
       id: "cupboard",
       discipline: "3d",
       title: "Cupboard",
       alt: "Tall wooden cupboard with glass doors.",
-      images: ["3D/large/Cupboard.jpg"],
+      images: ["3d/Cupboard.jpg"],
     },
     {
       id: "dresser",
       discipline: "3d",
       title: "Dresser",
       alt: "Wooden dresser with ring-pull drawers.",
-      images: ["3D/large/Dresser.jpg"],
+      images: ["3d/Dresser.jpg"],
     },
     {
       id: "pier",
@@ -285,7 +286,7 @@ window.PORTFOLIO = {
       title: "The Pier",
       note: "My first modeled 3D scene",
       alt: "Wooden pier at night with a rowboat, a chair and a red cooler.",
-      images: ["3D/large/pier.jpg"],
+      images: ["3d/pier.jpg"],
     },
 
     /* 2D ART */
@@ -295,7 +296,7 @@ window.PORTFOLIO = {
       title: "BB-8",
       note: "Digital print",
       alt: "Framed poster of the droid BB-8 in front of a desert city with two suns.",
-      images: ["2D/large/star wars bb 8 droid print display.jpg"],
+      images: ["2d/star wars bb 8 droid print display.jpg"],
     },
     {
       id: "stormtrooper",
@@ -303,7 +304,7 @@ window.PORTFOLIO = {
       title: "Stormtrooper",
       note: "Digital print",
       alt: "Framed poster of a stormtrooper under a starry teal sky.",
-      images: ["2D/large/star wars the force awakens stormtrooper print - 3.jpg"],
+      images: ["2d/star wars the force awakens stormtrooper print - 3.jpg"],
     },
     {
       id: "yoda",
@@ -311,7 +312,7 @@ window.PORTFOLIO = {
       title: "Yoda",
       note: "Digital painting",
       alt: "Digital painting of Yoda leaping with a green lightsaber.",
-      images: ["2D/large/Digital Drawing Yoda.jpg"],
+      images: ["2d/Digital Drawing Yoda.jpg"],
     },
     {
       id: "scream-painting",
@@ -319,7 +320,7 @@ window.PORTFOLIO = {
       title: "Reaching Out",
       note: "Digital painting over a pencil sketch by Steven Beagle",
       alt: "Digital painting of a shouting man reaching up toward the light.",
-      images: ["2D/large/painting 1.jpg"],
+      images: ["2d/painting 1.jpg"],
     },
     {
       id: "treasure-map",
@@ -327,7 +328,7 @@ window.PORTFOLIO = {
       title: "Treasure Map",
       note: "Colors by me, pencils by Ralph Garcia",
       alt: "Colorful treasure map with a pirate ship, palm trees and a coastline.",
-      images: ["2D/large/Map Colors.jpg"],
+      images: ["2d/Map Colors.jpg"],
     },
     {
       id: "missile",
@@ -335,7 +336,7 @@ window.PORTFOLIO = {
       title: "Missile",
       note: "2D art for a mobile game",
       alt: "Detailed side view of a missile with a red nose cone.",
-      images: ["2D/large/Missile.jpg"],
+      images: ["2d/Missile.jpg"],
     },
     {
       id: "sentinel",
@@ -343,7 +344,7 @@ window.PORTFOLIO = {
       title: "Matrix Sentinel",
       note: "Pencil",
       alt: "Pencil drawing of a many-armed Sentinel machine from The Matrix.",
-      images: ["2D/large/Matrix Sentinal.jpg"],
+      images: ["2d/Matrix Sentinal.jpg"],
     },
     {
       id: "squirrel-monkey",
@@ -351,7 +352,7 @@ window.PORTFOLIO = {
       title: "Squirrel Monkey",
       note: "Pencil",
       alt: "Pencil drawing of a squirrel monkey sitting on a post.",
-      images: ["2D/large/Squirell Monkey.jpg"],
+      images: ["2d/Squirell Monkey.jpg"],
     },
     {
       id: "wii-remote",
@@ -359,7 +360,7 @@ window.PORTFOLIO = {
       title: "Player One",
       note: "Pencil",
       alt: "Pencil drawing of a hand holding a Wii remote.",
-      images: ["2D/large/Sketch 01.jpg"],
+      images: ["2d/Sketch 01.jpg"],
     },
     {
       id: "rock-on",
@@ -367,7 +368,7 @@ window.PORTFOLIO = {
       title: "Rock On",
       note: "Pencil",
       alt: "Pencil drawing of a hand making the rock-on sign.",
-      images: ["2D/large/Sketch 04.jpg"],
+      images: ["2d/Sketch 04.jpg"],
     },
     {
       id: "fabric-study",
@@ -375,7 +376,7 @@ window.PORTFOLIO = {
       title: "Fabric Study",
       note: "Pencil",
       alt: "Pencil study of the folds in a pillow.",
-      images: ["2D/large/Sketch 03.jpg"],
+      images: ["2d/Sketch 03.jpg"],
     },
     {
       id: "figure-study",
@@ -383,7 +384,7 @@ window.PORTFOLIO = {
       title: "Figure Study",
       note: "Pencil",
       alt: "Pencil life drawing of a reclining figure.",
-      images: ["2D/large/Sketch 02.jpg"],
+      images: ["2d/Sketch 02.jpg"],
     },
 
     /* COMICS */
@@ -395,10 +396,10 @@ window.PORTFOLIO = {
       alt: "Comic cover showing a dark-haired man in profile with his collar turned up.",
       focus: "bottom",
       images: [
-        "2D/large/Blackbird Comic Cover.jpg",
-        { src: "Work/Blackbird Comic Book.jpg", caption: "Printed cover" },
-        { src: "Work/Blackbird-Comic-Book-0.jpg", caption: "Issue 0" },
-        { src: "Work/Blackbird_issue_01.jpg", caption: "Issue 1" },
+        "comics/Blackbird Comic Cover.jpg",
+        { src: "comics/Blackbird Comic Book.jpg", caption: "Printed cover" },
+        { src: "comics/Blackbird-Comic-Book-0.jpg", caption: "Issue 0" },
+        { src: "comics/Blackbird_issue_01.jpg", caption: "Issue 1" },
       ],
     },
     {
@@ -408,13 +409,13 @@ window.PORTFOLIO = {
       note: "Letters for the series. Published by Resistance Entertainment",
       alt: "Black and white Blackbird comic page with speech balloons and captions.",
       images: [
-        "2D/large/comic_letters_03.jpg",
-        "2D/large/comic_letters_01.jpg",
-        "2D/large/comic_letters_02.jpg",
-        "2D/large/comic_letters_04.jpg",
-        "2D/large/comic_letters_05.jpg",
-        "2D/large/comic_letters_06.jpg",
-        "2D/large/comic_letters_07.jpg",
+        "comics/comic_letters_03.jpg",
+        "comics/comic_letters_01.jpg",
+        "comics/comic_letters_02.jpg",
+        "comics/comic_letters_04.jpg",
+        "comics/comic_letters_05.jpg",
+        "comics/comic_letters_06.jpg",
+        "comics/comic_letters_07.jpg",
       ],
     },
     {
@@ -423,7 +424,7 @@ window.PORTFOLIO = {
       title: "Morning Star",
       note: "Tones by me, pencils and inks by Larry Jarrell",
       alt: "Comic page in moody gray tones of a woman facing a tentacle-faced creature in a flat cap.",
-      images: ["2D/large/Comic Page Tones.jpg"],
+      images: ["comics/Comic Page Tones.jpg"],
     },
     {
       id: "spider-man",
@@ -431,7 +432,7 @@ window.PORTFOLIO = {
       title: "Spider-Man",
       note: "Inks and colors by me, pencils by Jo Bonito",
       alt: "Unmasked Spider-Man standing against a pink and purple sky.",
-      images: ["2D/large/Spiderman Colors.jpg"],
+      images: ["comics/Spiderman Colors.jpg"],
     },
 
     /* GRAPHIC DESIGN */
@@ -442,9 +443,9 @@ window.PORTFOLIO = {
       note: "Movie posters for a short film by Ryan Anthony",
       alt: "Movie poster for Recurring with a blue tent in a dark forest.",
       images: [
-        "GraphicDesign/large/Recurring - Poster 2 - Low - Web.jpg",
-        "GraphicDesign/large/Recurring - Poster 1 - Low - Web.jpg",
-        "GraphicDesign/large/Recurring - Poster 3 - HQ - Web.jpg",
+        "graphic-design/Recurring - Poster 2 - Low - Web.jpg",
+        "graphic-design/Recurring - Poster 1 - Low - Web.jpg",
+        "graphic-design/Recurring - Poster 3 - HQ - Web.jpg",
       ],
     },
     {
@@ -454,8 +455,8 @@ window.PORTFOLIO = {
       note: "Movie posters for a short film by Ryan Anthony",
       alt: "White movie poster for Now Playing with a film camera hanging from a red necktie.",
       images: [
-        "GraphicDesign/large/Now Playing - Hanging Camera Poster - HQ - WEB.jpg",
-        "GraphicDesign/large/Now Playing - Script Poster - Low - Web.jpg",
+        "graphic-design/Now Playing - Hanging Camera Poster - HQ - WEB.jpg",
+        "graphic-design/Now Playing - Script Poster - Low - Web.jpg",
       ],
     },
     {
@@ -464,7 +465,7 @@ window.PORTFOLIO = {
       title: "Before the Fame",
       note: "TV show logo",
       alt: "Before the Fame with Mike Sherman logo surrounded by gold stars.",
-      images: ["GraphicDesign/large/tv show custom logo.jpg"],
+      images: ["graphic-design/tv show custom logo.jpg"],
     },
     {
       id: "bcsn",
@@ -472,7 +473,7 @@ window.PORTFOLIO = {
       title: "Black Commerce Student Network",
       note: "Logo",
       alt: "Round navy BCSN logo.",
-      images: ["GraphicDesign/large/Business school logo.jpg"],
+      images: ["graphic-design/Business school logo.jpg"],
     },
     {
       id: "combat-fitness",
@@ -480,7 +481,7 @@ window.PORTFOLIO = {
       title: "Combat Fitness",
       note: "Logo",
       alt: "Round black and yellow logo with a skull and the words Fit 2 Fight.",
-      images: ["GraphicDesign/large/Vector Design 01.jpg"],
+      images: ["graphic-design/Vector Design 01.jpg"],
     },
     {
       id: "idia",
@@ -488,7 +489,7 @@ window.PORTFOLIO = {
       title: "International Dental Implant Association",
       note: "Logo",
       alt: "Round navy crest with a golden implant and a red flame.",
-      images: ["GraphicDesign/large/Vector Design 02.jpg"],
+      images: ["graphic-design/Vector Design 02.jpg"],
     },
     {
       id: "fundacion-garg",
@@ -496,7 +497,7 @@ window.PORTFOLIO = {
       title: "Fundación Dr. Garg",
       note: "Logo",
       alt: "Blue letter G logo over a ribbon.",
-      images: ["GraphicDesign/large/business logo 01.jpg"],
+      images: ["graphic-design/business logo 01.jpg"],
     },
     {
       id: "baker",
@@ -504,7 +505,7 @@ window.PORTFOLIO = {
       title: "Running Baker",
       note: "Vector illustration",
       alt: "Cartoon baker in a checkered apron running with a purple cake.",
-      images: ["GraphicDesign/large/Vector Design 03.jpg"],
+      images: ["graphic-design/Vector Design 03.jpg"],
     },
     {
       id: "dancing-couple",
@@ -512,7 +513,7 @@ window.PORTFOLIO = {
       title: "Dancing Couple",
       note: "Vector illustration",
       alt: "Cartoon of an older couple dancing.",
-      images: ["GraphicDesign/large/Vector Design 04.jpg"],
+      images: ["graphic-design/Vector Design 04.jpg"],
     },
     {
       id: "tates-shirt",
@@ -520,7 +521,7 @@ window.PORTFOLIO = {
       title: "Tate’s Comics Shirt",
       note: "Winning design for Tate’s comic book store",
       alt: "Black T-shirt with a Las Vegas style Welcome to Fabulous Tate’s sign.",
-      images: ["GraphicDesign/large/Tshirt Design 05.jpg"],
+      images: ["graphic-design/Tshirt Design 05.jpg"],
     },
     {
       id: "nerd-shirts",
@@ -529,10 +530,10 @@ window.PORTFOLIO = {
       note: "T-shirt designs",
       alt: "Black T-shirt showing the evolution of man ending at a computer.",
       images: [
-        "GraphicDesign/large/Tshirt Design - Evolution of man nerd.jpg",
-        "GraphicDesign/large/tshirt design - nerd life.jpg",
-        "GraphicDesign/large/tshirt design - nerdy girls do it better.jpg",
-        "GraphicDesign/large/tshirt design - gaming i heart nerds.jpg",
+        "graphic-design/Tshirt Design - Evolution of man nerd.jpg",
+        "graphic-design/tshirt design - nerd life.jpg",
+        "graphic-design/tshirt design - nerdy girls do it better.jpg",
+        "graphic-design/tshirt design - gaming i heart nerds.jpg",
       ],
     },
     {
@@ -542,9 +543,9 @@ window.PORTFOLIO = {
       note: "T-shirt designs",
       alt: "Black T-shirt with a pixel heart and a game controller.",
       images: [
-        "GraphicDesign/large/tshirt design - gaming i heart nintendo.jpg",
-        "GraphicDesign/large/tshirt design - gaming coexist.jpg",
-        "GraphicDesign/large/tshirt design - gaming caution campers.jpg",
+        "graphic-design/tshirt design - gaming i heart nintendo.jpg",
+        "graphic-design/tshirt design - gaming coexist.jpg",
+        "graphic-design/tshirt design - gaming caution campers.jpg",
       ],
     },
     {
@@ -554,10 +555,10 @@ window.PORTFOLIO = {
       note: "T-shirt designs for businesses and events",
       alt: "White T-shirt with a comic-style bar mitzvah design.",
       images: [
-        "GraphicDesign/large/Tshirt Design 04.jpg",
-        "GraphicDesign/large/Tshirt Design 01.jpg",
-        "GraphicDesign/large/Tshirt Design 02.jpg",
-        "GraphicDesign/large/Tshirt Design 03.jpg",
+        "graphic-design/Tshirt Design 04.jpg",
+        "graphic-design/Tshirt Design 01.jpg",
+        "graphic-design/Tshirt Design 02.jpg",
+        "graphic-design/Tshirt Design 03.jpg",
       ],
     },
     {
@@ -567,14 +568,14 @@ window.PORTFOLIO = {
       note: "Custom party invitations",
       alt: "Two Spider-Man birthday invitations on a wooden table.",
       images: [
-        { src: "GraphicDesign/large/birthday card spiderman.jpg", caption: "Spider-Man" },
-        { src: "GraphicDesign/large/birthday card batman.jpg", caption: "Lego Batman" },
-        { src: "GraphicDesign/large/birthday card avengers.jpg", caption: "Avengers" },
-        { src: "GraphicDesign/large/birthday card big hero 6.jpg", caption: "Big Hero 6" },
-        { src: "GraphicDesign/large/birthday card minions.jpg", caption: "Minions" },
-        { src: "GraphicDesign/large/birthday card paw patrol.jpg", caption: "Paw Patrol" },
-        { src: "GraphicDesign/large/ninja turtles birthday card invitation sample.jpg", caption: "Ninja Turtles" },
-        { src: "GraphicDesign/large/Transformers movie birthday card invitation sample.jpg", caption: "Transformers" },
+        { src: "graphic-design/birthday card spiderman.jpg", caption: "Spider-Man" },
+        { src: "graphic-design/birthday card batman.jpg", caption: "Lego Batman" },
+        { src: "graphic-design/birthday card avengers.jpg", caption: "Avengers" },
+        { src: "graphic-design/birthday card big hero 6.jpg", caption: "Big Hero 6" },
+        { src: "graphic-design/birthday card minions.jpg", caption: "Minions" },
+        { src: "graphic-design/birthday card paw patrol.jpg", caption: "Paw Patrol" },
+        { src: "graphic-design/ninja turtles birthday card invitation sample.jpg", caption: "Ninja Turtles" },
+        { src: "graphic-design/Transformers movie birthday card invitation sample.jpg", caption: "Transformers" },
       ],
     },
     {
@@ -583,7 +584,7 @@ window.PORTFOLIO = {
       title: "Center for Dental Implants",
       note: "Folded brochure",
       alt: "Outside of a navy and gold folded brochure titled Straight Talk.",
-      images: ["GraphicDesign/large/Brochure 01.jpg", { src: "GraphicDesign/large/Brochure 02.jpg", caption: "Inside" }],
+      images: ["graphic-design/Brochure 01.jpg", { src: "graphic-design/Brochure 02.jpg", caption: "Inside" }],
     },
     {
       id: "symposium",
@@ -591,7 +592,7 @@ window.PORTFOLIO = {
       title: "Implant Symposium",
       note: "Event brochure",
       alt: "Event brochure with a tropical island photo and a registration form.",
-      images: ["GraphicDesign/large/Brochure 03.jpg", { src: "GraphicDesign/large/Brochure 04.jpg", caption: "Inside" }],
+      images: ["graphic-design/Brochure 03.jpg", { src: "graphic-design/Brochure 04.jpg", caption: "Inside" }],
     },
     {
       id: "puzzle-posters",
@@ -599,7 +600,7 @@ window.PORTFOLIO = {
       title: "The Final Puzzle Piece",
       note: "Poster ads",
       alt: "Poster ad of a smiling woman blowing golden puzzle pieces.",
-      images: ["GraphicDesign/large/Poster 02.jpg", "GraphicDesign/large/Poster 01.jpg"],
+      images: ["graphic-design/Poster 02.jpg", "graphic-design/Poster 01.jpg"],
     },
     {
       id: "print-ads",
@@ -608,8 +609,8 @@ window.PORTFOLIO = {
       note: "Print and newspaper ads",
       alt: "Print ad for implant dentistry with a woman holding a green apple.",
       images: [
-        { src: "GraphicDesign/large/Print Ad.jpg", caption: "Print ad" },
-        { src: "GraphicDesign/large/Newspaper ad.jpg", caption: "Newspaper ad" },
+        { src: "graphic-design/Print Ad.jpg", caption: "Print ad" },
+        { src: "graphic-design/Newspaper ad.jpg", caption: "Newspaper ad" },
       ],
     },
     {
@@ -618,7 +619,7 @@ window.PORTFOLIO = {
       title: "Implant Coordinator Handbook",
       note: "Textbook cover",
       alt: "White and blue textbook cover with a dental implant.",
-      images: ["GraphicDesign/large/Textbook Design.jpg"],
+      images: ["graphic-design/Textbook Design.jpg"],
     },
     {
       id: "football-money",
@@ -626,7 +627,7 @@ window.PORTFOLIO = {
       title: "Big Money Football",
       note: "Photoshop composite",
       alt: "Football player crouching in front of giant gold dollar signs.",
-      images: ["GraphicDesign/large/photoshop image 01.jpg"],
+      images: ["graphic-design/photoshop image 01.jpg"],
     },
     {
       id: "goldfish-bulb",
@@ -634,7 +635,7 @@ window.PORTFOLIO = {
       title: "Bright Idea",
       note: "Photoshop composite",
       alt: "Goldfish leaping out of a light bulb filled with water.",
-      images: ["GraphicDesign/large/photoshop image 02.jpg"],
+      images: ["graphic-design/photoshop image 02.jpg"],
     },
     {
       id: "taj-mahal",
@@ -642,7 +643,7 @@ window.PORTFOLIO = {
       title: "Taj Mahal Retouch",
       note: "Photo retouch for print",
       alt: "Before and after photos of the Taj Mahal, the second with brighter color and clean water.",
-      images: ["GraphicDesign/large/photoshop before and after 01.jpg"],
+      images: ["graphic-design/photoshop before and after 01.jpg"],
     },
     {
       id: "presentations",
@@ -651,10 +652,10 @@ window.PORTFOLIO = {
       note: "PowerPoint and Keynote slides",
       alt: "Purple and white slide for a phlebotomy course.",
       images: [
-        "GraphicDesign/large/powerpoint keynote presentation slide 04.jpg",
-        "GraphicDesign/large/powerpoint keynote presentation slide 01.jpg",
-        "GraphicDesign/large/powerpoint keynote presentation slide 02.jpg",
-        "GraphicDesign/large/powerpoint keynote presentation slide 03.jpg",
+        "graphic-design/powerpoint keynote presentation slide 04.jpg",
+        "graphic-design/powerpoint keynote presentation slide 01.jpg",
+        "graphic-design/powerpoint keynote presentation slide 02.jpg",
+        "graphic-design/powerpoint keynote presentation slide 03.jpg",
       ],
     },
 
@@ -664,28 +665,28 @@ window.PORTFOLIO = {
       discipline: "web",
       title: "Specialized Investigations Consultants",
       alt: "Dark website with a shield logo and a private investigation banner.",
-      images: ["Websites/thumb/sinvestigations.jpg"],
+      images: ["websites/sinvestigations.jpg"],
     },
     {
       id: "grafico-studio-72",
       discipline: "web",
       title: "Grafico Studio 72",
       alt: "Teal and white retro website for a print shop.",
-      images: ["Websites/thumb/Grafico-studio-72.jpg"],
+      images: ["websites/Grafico-studio-72.jpg"],
     },
     {
       id: "code4software",
       discipline: "web",
       title: "Code4Software",
       alt: "Navy and white software company website.",
-      images: ["Websites/thumb/code4software.jpg"],
+      images: ["websites/code4software.jpg"],
     },
     {
       id: "code4mobile",
       discipline: "web",
       title: "Code4Mobile",
       alt: "Navy and white website showing a row of mobile apps.",
-      images: ["Websites/thumb/code4mobile.jpg"],
+      images: ["websites/code4mobile.jpg"],
     },
 
     /* GAMES */
@@ -695,7 +696,7 @@ window.PORTFOLIO = {
       title: "American Pickers",
       note: "Textures, materials and 3D models. Virtual Prophecy Entertainment",
       alt: "American Pickers: The Road Less Traveled game cover.",
-      images: ["Work/American Pickers Game.jpg"],
+      images: ["games/American Pickers Game.jpg"],
     },
     {
       id: "flower-farmer",
@@ -703,7 +704,7 @@ window.PORTFOLIO = {
       title: "Flower Farmer",
       note: "Lead artist: mobile graphics and UI. Code4Mobile",
       alt: "Flower Farmer game icon with a large blue daisy.",
-      images: ["Work/Flower Farmer Game.png"],
+      images: ["games/Flower Farmer Game.png"],
     },
     {
       id: "skateboard-ninjas-2",
