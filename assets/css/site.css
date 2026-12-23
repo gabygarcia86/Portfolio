@@ -1778,8 +1778,8 @@ body:has(.viewer[open]) {
   }
 
   .resume {
-    grid-template-columns: 1.75in 1fr;
-    gap: 0.38in;
+    grid-template-columns: 2.05in 1fr;
+    gap: 0.3in;
     margin-top: 0.2in;
   }
 
@@ -1799,6 +1799,11 @@ body:has(.viewer[open]) {
 
   .plain-list li {
     padding: 1px 0 1px 12px;
+  }
+
+  .resume-side .plain-list li {
+    padding-block: 0;
+    font-size: 8.8pt;
   }
 
   .plain-list li::before {
