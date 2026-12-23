@@ -11,6 +11,13 @@
     { id: "about", label: "About", href: "about.html" },
   ];
 
+  const COPY_LABEL = "Copy email address";
+  const icon = (shapes) =>
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes}</svg>`;
+  const COPY_ICON = icon('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>');
+  const DONE_ICON = icon('<path d="m4 12.5 5 5L20 6.5"/>');
+  const FAILED_ICON = icon('<path d="M6 6l12 12M18 6 6 18"/>');
+
   const currentPage = document.body.dataset.page;
 
   const navLinks = NAV_ITEMS.map((item) => {
@@ -88,7 +95,8 @@
           </div>
           <div class="btn-row">
             <a class="btn btn-primary" href="mailto:${EMAIL}">${EMAIL}</a>
-            <button class="btn btn-ghost" type="button" data-copy-email>Copy address</button>
+            <button class="btn btn-ghost btn-icon" type="button" aria-label="${COPY_LABEL}" title="${COPY_LABEL}" data-copy-email>${COPY_ICON}</button>
+            <span class="sr-only" role="status" data-copy-status></span>
           </div>
         </div>
       </section>`
@@ -109,16 +117,24 @@
       </div>`;
 
     const copyButton = document.querySelector("[data-copy-email]");
+    const copyStatus = document.querySelector("[data-copy-status]");
     let resetTimer;
+
+    function showCopyState(shapes, title, message) {
+      copyButton.innerHTML = shapes;
+      copyButton.title = title;
+      copyStatus.textContent = message;
+    }
+
     copyButton.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(EMAIL);
-        copyButton.textContent = "Copied";
+        showCopyState(DONE_ICON, "Copied", "Copied");
       } catch {
-        copyButton.textContent = "Couldn’t copy";
+        showCopyState(FAILED_ICON, "Couldn’t copy", "Couldn’t copy");
       }
       clearTimeout(resetTimer);
-      resetTimer = setTimeout(() => (copyButton.textContent = "Copy address"), 2000);
+      resetTimer = setTimeout(() => showCopyState(COPY_ICON, COPY_LABEL, ""), 2000);
     });
   }
 
