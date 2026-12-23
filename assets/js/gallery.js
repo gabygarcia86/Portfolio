@@ -115,7 +115,7 @@
     list.replaceChildren(...items.map(createTile));
   }
 
-  /* Projects the viewer can step through: whatever galleries are showing, in page order. */
+  /* Projects the viewer can step through: whatever the filter is showing, in page order. */
   let viewable = [];
 
   /* Viewer */
@@ -317,15 +317,9 @@
     return { open };
   })();
 
-  /* Home page: galleries and thumbnails chosen by id in the HTML */
+  /* Home page: thumbnails chosen by id in the HTML */
 
   const listIds = (value) => value.split(",").map((id) => projectById.get(id.trim())).filter(Boolean);
-
-  document.querySelectorAll("[data-gallery]").forEach((list) => {
-    const items = listIds(list.dataset.gallery);
-    viewable.push(...items.filter((item) => item.images));
-    fillGallery(list, items);
-  });
 
   document.querySelectorAll("[data-thumbs]").forEach((holder) => {
     holder.append(

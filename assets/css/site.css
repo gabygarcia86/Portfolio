@@ -645,13 +645,9 @@ main {
 }
 
 /* Keeps the last row from stretching */
-.gallery:not(.gallery-featured)::after {
+.gallery::after {
   content: "";
   flex: 1000 0 0;
-}
-
-.gallery-featured {
-  --row: clamp(170px, 25vw, 340px);
 }
 
 .tile {

@@ -70,7 +70,7 @@ Then open <http://localhost:8000/>.
 
 If you skip step 3 the picture still shows, but it loads slower.
 
-To feature a project on the home page, add its `id` to the `data-gallery` list in `index.html`.
+To change the small pictures under "What I do" on the home page, edit the `data-thumbs` lists of project `id`s in `index.html`.
 
 ## Update the resume
 
