@@ -1,0 +1,127 @@
+/* Builds the header, contact band and footer used on every page, so they live in one place. */
+(function () {
+  const EMAIL = "Gabriel.E.Garcia@hotmail.com";
+  const ARCADE_URL = "https://gabygarcia86.github.io/GabysArcade/";
+
+  const NAV_ITEMS = [
+    { id: "home", label: "Home", href: "index.html" },
+    { id: "work", label: "Work", href: "work.html" },
+    { id: "services", label: "Services", href: "services.html" },
+    { id: "resume", label: "Resume", href: "resume.html" },
+    { id: "about", label: "About", href: "about.html" },
+  ];
+
+  const currentPage = document.body.dataset.page;
+
+  const navLinks = NAV_ITEMS.map((item) => {
+    const current = item.id === currentPage ? ' aria-current="page"' : "";
+    return `<li><a href="${item.href}"${current}>${item.label}</a></li>`;
+  }).join("");
+
+  const brand = `
+    <a class="brand" href="index.html" aria-label="Gaby Garcia home">
+      <img src="assets/img/gg-mark.svg" width="54" height="38" alt="">
+      <span class="brand-name">Gaby <span class="brand-accent">Garcia</span></span>
+    </a>`;
+
+  function renderHeader() {
+    const header = document.getElementById("site-header");
+    if (!header) return;
+
+    header.innerHTML = `
+      <a class="skip-link" href="#main">Skip to content</a>
+      <div class="site-header-inner">
+        ${brand}
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            ${navLinks}
+            <li><a class="nav-arcade" href="${ARCADE_URL}"><img src="assets/img/arcade/gabys-arcade-logo.webp" width="30" height="30" alt="">Gaby’s Arcade</a></li>
+          </ul>
+        </nav>
+      </div>`;
+
+    const toggle = header.querySelector(".nav-toggle");
+    const nav = header.querySelector(".site-nav");
+
+    function setOpen(open) {
+      nav.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    }
+
+    toggle.addEventListener("click", () => setOpen(!nav.classList.contains("is-open")));
+    nav.addEventListener("click", (event) => {
+      if (event.target.closest("a")) setOpen(false);
+    });
+    document.addEventListener("click", (event) => {
+      if (!header.contains(event.target)) setOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    // Moves focus directly, so the link also works on pages that set a <base>
+    // and doesn't replace the filter in the Work page's address.
+    header.querySelector(".skip-link").addEventListener("click", (event) => {
+      event.preventDefault();
+      document.getElementById("main").focus();
+    });
+  }
+
+  function renderFooter() {
+    const footer = document.getElementById("site-footer");
+    if (!footer) return;
+
+    footer.insertAdjacentHTML(
+      "beforebegin",
+      `<section class="contact" aria-labelledby="contact-heading">
+        <div class="contact-inner">
+          <div>
+            <h2 id="contact-heading">Need something made?</h2>
+            <p>Tell me what you have in mind. Email is the best way to reach me.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="mailto:${EMAIL}">${EMAIL}</a>
+            <button class="btn btn-ghost" type="button" data-copy-email>Copy address</button>
+          </div>
+        </div>
+      </section>`
+    );
+
+    footer.innerHTML = `
+      <div class="site-footer-inner">
+        ${brand}
+        <nav aria-label="Footer">
+          <ul class="footer-nav">
+            ${navLinks}
+            <li><a href="${ARCADE_URL}">Gaby’s Arcade</a></li>
+            <li><a href="https://www.linkedin.com/in/gabriel-garcia-a5341015">LinkedIn</a></li>
+            <li><a href="https://www.deviantart.com/3dgaby">DeviantArt</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copyright">© ${new Date().getFullYear()} Gabriel “Gaby” Garcia. Characters and brands shown belong to their owners.</p>
+      </div>`;
+
+    const copyButton = document.querySelector("[data-copy-email]");
+    let resetTimer;
+    copyButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(EMAIL);
+        copyButton.textContent = "Copied";
+      } catch {
+        copyButton.textContent = "Couldn’t copy";
+      }
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => (copyButton.textContent = "Copy address"), 2000);
+    });
+  }
+
+  renderHeader();
+  renderFooter();
+})();

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      // GitHub Pages shows this file at whatever address was missing, so paths need a fixed starting point.
+      const root = location.hostname.endsWith("github.io") ? `/${location.pathname.split("/")[1]}/` : "/";
+      document.write(`<base href="${root}">`);
+
+      // Pages from the old site, and where their content lives now.
+      const moved = {
+        "portfolio.html": "work.html",
+        "3DGallery.html": "work.html#3d",
+        "2DGallery.html": "work.html#2d",
+        "GraphicDesign.html": "work.html#design",
+        "Websites.html": "work.html#web",
+        "games.html": "work.html#games",
+        "contact.html": "about.html",
+      };
+      const target = moved[location.pathname.split("/").pop()];
+      if (target) location.replace(root + target);
+    </script>
+    <title>Page not found | Gaby Garcia</title>
+    <meta name="description" content="This page doesn’t exist.">
+    <meta name="theme-color" content="#070b16">
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="icon/favicon.ico" sizes="32x32">
+    <link rel="icon" href="icon/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon/icon-180.png">
+    <link rel="preload" href="assets/fonts/oxanium-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/layout.js" defer></script>
+  </head>
+  <body data-page="not-found">
+    <header class="site-header" id="site-header">
+      <noscript><a href="index.html">Home</a> <a href="work.html">Work</a> <a href="services.html">Services</a> <a href="resume.html">Resume</a> <a href="about.html">About</a></noscript>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="not-found">
+        <div class="cube-scene" aria-hidden="true"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <h1>404: Missing texture</h1>
+        <p>There’s no page at this address. It may have moved when the site was rebuilt.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="index.html">Back home</a>
+          <a class="btn btn-ghost" href="work.html">See my work</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <noscript><a href="mailto:Gabriel.E.Garcia@hotmail.com">Gabriel.E.Garcia@hotmail.com</a></noscript>
+    </footer>
+  </body>
+</html>

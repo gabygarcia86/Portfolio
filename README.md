@@ -1,0 +1,76 @@
+# Gaby Garcia's portfolio
+
+3D models, digital art, comics, graphic design, websites and games.
+
+Live site: <https://gabygarcia86.github.io/Portfolio/>
+
+It's a static site with no framework and no build step, built the same way as [Gaby's Arcade](https://github.com/gabygarcia86/GabysArcade). Edit a file, push, and the change goes live.
+
+## Folders
+
+```text
+Portfolio/
+├── index.html            Home
+├── work.html             Every project, filtered by type
+├── services.html         What I do and what I can make
+├── resume.html           Resume, also the source of the PDF
+├── about.html            About page
+├── 404.html              "Page not found" page, and redirects from the old site's pages
+├── data/
+│   ├── work.js           ★ Every project. This is the file you'll edit most
+│   └── images.js         Picture sizes, written by the image tool
+├── images/               Original artwork
+├── downloads/            Resume PDF and the magazine feature
+├── assets/
+│   ├── css/site.css      All styling. Colors are at the top
+│   ├── js/layout.js      Header, contact band and footer
+│   ├── js/gallery.js     Galleries, filter and picture viewer
+│   ├── fonts/            Oxanium and Sora, with their licenses
+│   └── img/              Web-sized pictures. work/ is written by the image tool
+├── icon/                 Site icons
+└── tools/build_images.py Makes the web-sized pictures
+```
+
+## Preview locally
+
+```bash
+python -m http.server 8000
+```
+
+Then open <http://localhost:8000/>.
+
+## Add artwork
+
+1. Put the full-size picture in `images/2D/large/`, `images/3D/large/` or `images/GraphicDesign/large/`.
+2. Add a project to `data/work.js`:
+
+   ```js
+   {
+     id: "space-llama",
+     discipline: "3d",
+     title: "Space Llama",
+     note: "Model and textures",
+     alt: "Llama in a space suit floating past the moon.",
+     images: [
+       "3D/large/Space Llama 01.jpg",
+       { src: "3D/large/Space Llama 02.jpg", caption: "Texture maps" },
+     ],
+   },
+   ```
+
+3. Make the web-sized copies:
+
+   ```bash
+   pip install pillow
+   python tools/build_images.py
+   ```
+
+If you skip step 3 the picture still shows, but it loads slower.
+
+To feature a project on the home page, add its `id` to the `data-gallery` list in `index.html`.
+
+## Update the resume
+
+1. Edit `resume.html`.
+2. Open it in Chrome, choose **Print**, then **Save as PDF** with **Headers and footers** turned off.
+3. Save it as `downloads/Gabriel-Garcia-Resume.pdf`.

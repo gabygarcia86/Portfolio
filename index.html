@@ -1,255 +1,170 @@
-<!-- Welcome to Gaby Garcia's Portfolio, Thanks for coming by! 
- ________  ________  ________      ___    ___      ________  ________  ________  ________  ___  ________     
-|\   ____\|\   __  \|\   __  \    |\  \  /  /|    |\   ____\|\   __  \|\   __  \|\   ____\|\  \|\   __  \    
-\ \  \___|\ \  \|\  \ \  \|\ /_   \ \  \/  / /    \ \  \___|\ \  \|\  \ \  \|\  \ \  \___|\ \  \ \  \|\  \   
- \ \  \  __\ \   __  \ \   __  \   \ \    / /      \ \  \  __\ \   __  \ \   _  _\ \  \    \ \  \ \   __  \  
-  \ \  \|\  \ \  \ \  \ \  \|\  \   \/   / /        \ \  \|\  \ \  \ \  \ \  \\  \\ \  \____\ \  \ \  \ \  \ 
-   \ \_______\ \__\ \__\ \_______\__/   / /          \ \_______\ \__\ \__\ \__\\ _\\ \_______\ \__\ \__\ \__\
-    \|_______|\|__|\|__|\|_______|\____/ /            \|_______|\|__|\|__|\|__|\|__|\|_______|\|__|\|__|\|__|
-                                 \|____|/                                                                                                                                                                                                                                                                           
--->
-<html>
-	<head>
-		<title>Gaby Garcia | Digital Artist</title>
-		<meta name="author" content="Gaby Garcia">
-		<meta name="description"
-			content="Gaby Garcia | Digital Artist - Video Games - Graphic Design - Web Design - Comic Books">
-		<meta name="keywords"
-			content="Gaby, Gaby Garcia, Gabriel, video games, graphic design, web, digital art, artist">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link href="style.css" rel="stylesheet" type="text/css">
-		<link
-			href='https://fonts.googleapis.com/css?family=Cherry+Cream+Soda|Aldrich|Volkhov|Boogaloo'
-			rel='stylesheet' type='text/css'>
-		<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-		<!--  ------------------ Light Box ------------------  -->
-		<!-- Add jQuery library -->
-		<script type="text/javascript"
-			src="http://code.jquery.com/jquery-latest.min.js"></script>
-		<!-- Add fancyBox -->
-		<link rel="stylesheet" href="source/jquery.fancybox.css" type="text/css"
-			media="screen" />
-		<script type="text/javascript" src="source/jquery.fancybox.pack.js"></script>
-		<script type="text/javascript">
-			$(document).ready(function() {
-			$(".fancybox").fancybox();
-			});
-		</script>
-		<!--  ------------------ Light Box ------------------  -->
-	</head>
-	<body>
-		<!--  ------------------ NAV BAR ------------------  -->
-		<div id="menu">
-			<div id="container">
-				<a href="index.html"><img src="images/logo.png" alt="Gaby"
-						class="logosmall"></a>
-				<input class="menu-toggle" type="checkbox" id="menu-toggle"
-					aria-label="Toggle navigation menu">
-				<label class="menu-toggle-label" for="menu-toggle">
-					<img src="images/menu.gif" alt>
-				</label>
-				<ul class="navbar">
-					<li><a href="portfolio.html">Portfolio</a>
-						<ul>
-							<li><a href="games.html">Games</a></li>
-							<li><a href="3DGallery.html">3D</a></li>
-							<li><a href="2DGallery.html">2D</a></li>
-							<li><a href="Websites.html">Web</a></li>
-							<li><a href="GraphicDesign.html">Design</a></li>
-						</ul>
-					</li>
-					<li><a href="services.html">Services</a>
-					</li>
-					<li><a href="resume.html">Resume</a>
-					</li>
-					<li><a href="contact.html">Contact</a>
-					</li>
-				</ul>
-				<div id="navbarright">
-					<a href="mailto: gabriel.e.garcia@hotmail.com?" target="_top"
-						class="icons"><img src="images/email.gif" alt="Email Me"
-							class="icons"></a>
-					<a href="http://www.linkedin.com/pub/gabriel-garcia/15/410/a53"
-						target="blank" class="icons"><img src="images/linkedin.gif" alt="Linkedin"
-							class="icons"></a>
-					<a href="http://3dgaby.deviantart.com/" target="blank" class="icons"><img
-							src="images/deviantart.gif" alt="Deviant Art" class="icons"></a>
-				</div>
-			</div>
-		</div>
-		<!-- ------------------ NAV BAR ------------------  -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gaby Garcia | Digital Artist</title>
+    <meta name="description" content="Portfolio of Gaby Garcia, digital artist and game technical designer: 3D models, digital art, comics, graphic design, websites and games.">
+    <meta name="theme-color" content="#070b16">
+    <link rel="canonical" href="https://gabygarcia86.github.io/Portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gaby Garcia">
+    <meta property="og:title" content="Gaby Garcia | Digital Artist">
+    <meta property="og:description" content="Portfolio of Gaby Garcia, digital artist and game technical designer: 3D models, digital art, comics, graphic design, websites and games.">
+    <meta property="og:url" content="https://gabygarcia86.github.io/Portfolio/">
+    <meta property="og:image" content="https://gabygarcia86.github.io/Portfolio/assets/img/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="icon/favicon.ico" sizes="32x32">
+    <link rel="icon" href="icon/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon/icon-180.png">
+    <link rel="preload" href="assets/fonts/oxanium-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="data/images.js" defer></script>
+    <script src="data/work.js" defer></script>
+    <script src="assets/js/layout.js" defer></script>
+    <script src="assets/js/gallery.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header" id="site-header">
+      <noscript><a href="index.html">Home</a> <a href="work.html">Work</a> <a href="services.html">Services</a> <a href="resume.html">Resume</a> <a href="about.html">About</a></noscript>
+    </header>
 
-		<!-- ------------------ Content ------------------  -->
+    <main id="main" tabindex="-1">
+      <section class="hero chamfer" aria-labelledby="hero-title">
+        <div>
+          <p class="hero-role">Digital artist and game technical designer</p>
+          <h1 class="hero-title" id="hero-title"><span>Gaby</span> <span class="brand-accent">Garcia</span></h1>
+          <p class="hero-message">I bring video games to life with art, animation and visual effects. I also paint, letter comics, design logos and posters, and build websites.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="work.html">See my work</a>
+            <a class="btn btn-ghost" href="resume.html">Resume</a>
+          </div>
+        </div>
+        <figure>
+          <div class="compare" data-compare>
+            <img src="assets/img/hero/sword-textured-912.webp" srcset="assets/img/hero/sword-textured-560.webp 560w, assets/img/hero/sword-textured-912.webp 912w" sizes="(max-width: 820px) 90vw, 560px" width="912" height="912" alt="Curved fantasy sword with a carved stone blade and a leather-wrapped grip." fetchpriority="high">
+            <img class="compare-sculpt" src="assets/img/hero/sword-clay-912.webp" srcset="assets/img/hero/sword-clay-560.webp 560w, assets/img/hero/sword-clay-912.webp 912w" sizes="(max-width: 820px) 90vw, 560px" width="912" height="912" alt="The same sword as an untextured gray sculpt.">
+            <span class="compare-label" aria-hidden="true">Sculpt</span>
+            <span class="compare-label" aria-hidden="true">Textured</span>
+            <div class="compare-line" aria-hidden="true"></div>
+            <input type="range" min="0" max="100" value="46" aria-label="Compare the sculpt with the textured sword">
+          </div>
+          <figcaption class="compare-caption">Drag to paint the sculpt.</figcaption>
+        </figure>
+      </section>
 
-		<div class="maincontent">
+      <section class="section" aria-labelledby="featured-heading">
+        <div class="section-head">
+          <h2 id="featured-heading">Selected work</h2>
+          <a href="work.html">See everything</a>
+        </div>
+        <ul class="gallery gallery-featured" data-gallery="steampunk-rifle, blackbird-cover, fighter-ship, bb8, recurring, cod-remake, squirrel-monkey, artillery-cannon, before-the-fame"></ul>
+        <noscript><p class="noscript">The galleries need JavaScript to run.</p></noscript>
+      </section>
 
-			<div class="contentholder">
+      <section class="section" aria-labelledby="disciplines-heading">
+        <div class="section-head">
+          <h2 id="disciplines-heading">What I do</h2>
+          <a href="services.html">All services</a>
+        </div>
+        <ul class="disciplines">
+          <li class="discipline">
+            <h3><a href="work.html#3d">3D</a></h3>
+            <p>High- and low-poly models, custom materials and textures for games, printing and animation.</p>
+            <div class="discipline-thumbs" data-thumbs="stone-sword, robot-toy, diving-helmet, totem-pole"></div>
+          </li>
+          <li class="discipline">
+            <h3><a href="work.html#2d">2D Art</a></h3>
+            <p>Digital paintings, game art and pencil sketches.</p>
+            <div class="discipline-thumbs" data-thumbs="yoda, stormtrooper, sentinel, treasure-map"></div>
+          </li>
+          <li class="discipline">
+            <h3><a href="work.html#comics">Comics</a></h3>
+            <p>Cover art, inks, colors, tones and letters for published indie comics.</p>
+            <div class="discipline-thumbs" data-thumbs="spider-man, blackbird-letters, morning-star, blackbird-cover"></div>
+          </li>
+          <li class="discipline">
+            <h3><a href="work.html#design">Graphic Design</a></h3>
+            <p>Logos, vector art, T-shirts, posters, brochures, books and presentations.</p>
+            <div class="discipline-thumbs" data-thumbs="baker, bcsn, gaming-shirts, invitations"></div>
+          </li>
+          <li class="discipline">
+            <h3><a href="work.html#web">Websites</a></h3>
+            <p>Custom HTML and CSS built from scratch, and WordPress.</p>
+            <div class="discipline-thumbs" data-thumbs="grafico-studio-72, sic, code4mobile, code4software"></div>
+          </li>
+          <li class="discipline">
+            <h3><a href="work.html#games">Games</a></h3>
+            <p>Art for commercial titles, and my own free browser games.</p>
+            <div class="discipline-thumbs" data-thumbs="skateboard-ninjas-2, american-pickers, skyline-slinger, flower-farmer"></div>
+          </li>
+        </ul>
+      </section>
 
-				<br><br>
+      <section class="section" aria-labelledby="published-heading">
+        <div class="section-head">
+          <h2 id="published-heading">Published and launched</h2>
+        </div>
+        <div class="shelves">
+          <div class="shelf">
+            <div class="shelf-items">
+              <img src="assets/img/work/work-american-pickers-game-316.webp" width="316" height="250" loading="lazy" alt="American Pickers: The Road Less Traveled.">
+              <img src="assets/img/work/work-flower-farmer-game-256.webp" width="256" height="256" loading="lazy" alt="Flower Farmer.">
+            </div>
+            <h3>Video games and apps</h3>
+            <p>3D models, textures, mobile graphics and UI</p>
+          </div>
+          <div class="shelf">
+            <div class="shelf-items">
+              <img src="assets/img/work/work-blackbird-comic-book-167.webp" width="167" height="250" loading="lazy" alt="Blackbird comic cover with a man in profile.">
+              <img src="assets/img/work/work-blackbird-comic-book-0-167.webp" width="167" height="250" loading="lazy" alt="Blackbird issue 0 cover.">
+              <img src="assets/img/work/work-blackbird-issue-01-167.webp" width="167" height="250" loading="lazy" alt="Blackbird issue 1 cover.">
+            </div>
+            <h3>Comic books</h3>
+            <p>Cover art, letters and book design</p>
+          </div>
+          <div class="shelf">
+            <div class="shelf-items">
+              <img src="assets/img/work/work-practical-book-136.webp" width="136" height="171" loading="lazy" alt="Practical Implant Coordinator, Office Manager and Assistant Handbook.">
+              <img src="assets/img/work/work-prosthetics-book-128.webp" width="128" height="160" loading="lazy" alt="Implant Prosthetics Manual.">
+              <img src="assets/img/work/work-cookbook-to-defy-disease-112.webp" width="112" height="170" loading="lazy" alt="The Cookbook to Defy Disease and Decay.">
+            </div>
+            <h3>Books</h3>
+            <p>Book design, cover art and layout</p>
+          </div>
+          <div class="shelf">
+            <div class="shelf-items">
+              <img src="assets/img/work/work-recurring-167.webp" width="167" height="250" loading="lazy" alt="Recurring movie poster.">
+              <img src="assets/img/work/work-mindtaker-167.webp" width="167" height="250" loading="lazy" alt="Mind Taker movie poster.">
+            </div>
+            <h3>Short films and video</h3>
+            <p>Motion graphics, editing and end credits</p>
+          </div>
+        </div>
+      </section>
 
-				<center><h2>Welcome to the Portfolio of Gabriel "Gaby" Garcia</h2></center>
+      <section class="section" aria-labelledby="arcade-heading">
+        <div class="arcade chamfer">
+          <div class="arcade-copy">
+            <h2 id="arcade-heading"><img src="assets/img/arcade/gabys-arcade-logo.webp" width="56" height="56" alt=""> Gaby’s Arcade</h2>
+            <p>My own collection of free browser games and creative apps. I bring the ideas, art, animation and game design. No logins, no ads, no installs.</p>
+            <a class="btn btn-primary" href="https://gabygarcia86.github.io/GabysArcade/">Play at Gaby’s Arcade</a>
+          </div>
+          <ul class="arcade-games">
+            <li><a href="https://gabygarcia86.github.io/GabysArcade/games/skateboard_ninjas_2/"><img src="assets/img/arcade/skateboard-ninjas-2.webp" width="256" height="256" loading="lazy" alt="Skateboard Ninjas 2"></a></li>
+            <li><a href="https://gabygarcia86.github.io/GabysArcade/games/skyline_slinger/"><img src="assets/img/arcade/skyline-slinger.webp" width="256" height="256" loading="lazy" alt="Skyline Slinger"></a></li>
+            <li><a href="https://gabygarcia86.github.io/GabysArcade/games/touch_the_beat/"><img src="assets/img/arcade/touch-the-beat.webp" width="256" height="256" loading="lazy" alt="Touch the Beat"></a></li>
+            <li><a href="https://gabygarcia86.github.io/GabysArcade/games/postal_inspectors/"><img src="assets/img/arcade/postal-inspectors.webp" width="256" height="256" loading="lazy" alt="Postal Inspectors: Mail Call"></a></li>
+            <li><a href="https://gabygarcia86.github.io/GabysArcade/apps/3D_wonder_studio/"><img src="assets/img/arcade/3d-wonder-studio.webp" width="256" height="256" loading="lazy" alt="3D Wonder Studio"></a></li>
+            <li><a href="https://gabygarcia86.github.io/GabysArcade/apps/comic_book_studio/"><img src="assets/img/arcade/comic-book-studio.webp" width="256" height="256" loading="lazy" alt="Comic Book Studio"></a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
 
-				<br>
-
-				<center>
-					<a href="3DGallery.html"><img class="portbanner"
-							src="images/3Dbanner.jpg"></a>
-					<a href="Websites.html"><img class="portbanner"
-							src="images/website_banner.jpg"></a>
-					<a href="2DGallery.html"><img class="portbanner"
-							src="images/2Dbanner.jpg"></a>
-					<a href="GraphicDesign.html"><img class="portbanner"
-							src="images/GDbanner.jpg"></a>
-				</center>
-
-				<div class="spacer"></div>
-
-				<div class="centercol" style="margin-top:0px;">
-
-					<center>
-
-						<h2 style="margin-bottom:10px;">Launched Video Games / Apps</h2>
-
-						<a
-							href="http://www.bigfishgames.com/download-games/16388/american-pickers/index.html"
-							target="_blank"><img class="workimg"
-								src="images/Work/American%20Pickers%20Game.jpg"></a>
-
-						<a
-							href="https://play.google.com/store/apps/details?id=com.code4mobile.android.flowerfarmer"
-							target="_blank"><img class="workimg"
-								src="images/Work/Flower%20Farmer%20Game.png"></a>
-
-					</center>
-
-				</div>
-
-				<div class="centercol" style="margin-top:0px;">
-
-					<center>
-
-						<h2 style="margin-bottom:0px;">Published Comic Books</h2>
-						<p style="margin-bottom:10px;"><center>Cover Art / Letters / Book
-								Design</center></p>
-
-						<a href="http://www.resistanceentertainment.com/shopcomics.aspx#blackbird"
-							target="_blank"><img class="workimg"
-								src="images/Work/Blackbird%20Comic%20Book.jpg"></a>
-
-						<a href="http://www.resistanceentertainment.com/shopcomics.aspx#blackbird"
-							target="_blank"><img class="workimg"
-								src="images/Work/Blackbird-Comic-Book-0.jpg"></a>
-
-						<a href="http://www.resistanceentertainment.com/shopcomics.aspx#blackbird"
-							target="_blank"><img class="workimg"
-								src="images/Work/Blackbird_issue_01.jpg"></a>
-
-					</center>
-
-				</div>
-
-				<div class="centercol" style="margin-top:0px;">
-
-					<center>
-
-						<h2 style="margin-bottom:0px;">Published Books</h2>
-						<p style="margin-bottom:10px;"><center>Book Design / Cover Art /
-								Layout</center></p>
-
-						<a href="http://gargmultimediagroup.com/" target="_blank"><img
-								class="workimg" src="images/Work/practical%20book.png"></a>
-
-						<a href="http://gargmultimediagroup.com/" target="_blank"><img
-								class="workimg" src="images/Work/prosthetics%20book.png"></a>
-
-						<a
-							href="https://iu157.infusionsoft.com/app/orderForms/0a46f363-d061-4dd9-972f-6b36091fcc37"
-							target="_blank"><img class="workimg"
-								src="images/Work/Cookbook%20to%20defy%20disease.png"></a>
-
-					</center>
-
-				</div>
-
-				<div class="centercol" style="margin-top:0px;">
-
-					<center>
-
-						<h2 style="margin-bottom:0px;">Short Films / Video Projects</h2>
-						<p style="margin-bottom:10px;"><center>Motion Graphics / Editing / End
-								Credits</center></p>
-
-						<a href="http://anthonydigitalmedia.com/recurring.html"
-							target="_blank"><img class="workimg" src="images/Work/Recurring.jpg"></a>
-
-						<a href="http://www.resistanceentertainment.com/films.aspx"
-							target="_blank"><img class="workimg" src="images/Work/Mindtaker.jpg"></a>
-
-					</center>
-
-				</div>
-
-				<div class="spacer"></div>
-
-				<div class="pagetitle">
-
-					<p style="line-height: 25px;"><br>
-						<center>Here's a running list of all the stuff I make.</center>
-
-						<ul class="leftcolport" style="text-align: left;">
-							<li>Mobile Video Games</li>
-							<li>HTML5 Video Games</li>
-							<li>Comic Book - Cover Art, Colors, Letters</li>
-							<li>3D Print Models</li>
-							<li>Custom 3D Materials and Textures</li>
-							<li>3D Medical Animations</li>
-							<li>Userinterface</li>
-							<li>Digital Paintings</li>
-							<li>Pencil sketching</li>
-							<li>Storyboarding</li>
-							<li>Stick Figures</li>
-							<li>Motion Graphics</li>
-							<li>T-Shirt Designs</li>
-						</ul>
-
-						<ul class="rightcolport" style="text-align: left;">
-							<li>Websites - Custom Built and Wordpress</li>
-							<li>Business Branding</li>
-							<li>Company Logos</li>
-							<li>Letterheads</li>
-							<li>Business Cards</li>
-							<li>Flyers</li>
-							<li>Invitations</li>
-							<li>Banners</li>
-							<li>Posters - Advertisement, Movie</li>
-							<li>Medical Books - Layout and Design</li>
-							<li>Cook Books - Layout and Design</li>
-							<li>Photo Retouching</li>
-							<li>Presentations - Keynote and Powerpoint</li>
-						</ul>
-					</p>
-				</div>
-
-			</div>
-
-		</div>
-
-		<!-- ------------------ Content ------------------  -->
-		<div class="spacer"></div>
-		<!--  ------------------ FOOTER ------------------  -->
-		<div data-site-footer></div>
-		<script src="footer-loader.js"></script>
-		<!--  ------------------ FOOTER ------------------  -->
-	</body>
+    <footer class="site-footer" id="site-footer">
+      <noscript><a href="mailto:Gabriel.E.Garcia@hotmail.com">Gabriel.E.Garcia@hotmail.com</a></noscript>
+    </footer>
+  </body>
 </html>
-<!--
- ________  ________  ________      ___    ___      ________  ________  ________  ________  ___  ________     
-|\   ____\|\   __  \|\   __  \    |\  \  /  /|    |\   ____\|\   __  \|\   __  \|\   ____\|\  \|\   __  \    
-\ \  \___|\ \  \|\  \ \  \|\ /_   \ \  \/  / /    \ \  \___|\ \  \|\  \ \  \|\  \ \  \___|\ \  \ \  \|\  \   
- \ \  \  __\ \   __  \ \   __  \   \ \    / /      \ \  \  __\ \   __  \ \   _  _\ \  \    \ \  \ \   __  \  
-  \ \  \|\  \ \  \ \  \ \  \|\  \   \/   / /        \ \  \|\  \ \  \ \  \ \  \\  \\ \  \____\ \  \ \  \ \  \ 
-   \ \_______\ \__\ \__\ \_______\__/   / /          \ \_______\ \__\ \__\ \__\\ _\\ \_______\ \__\ \__\ \__\
-    \|_______|\|__|\|__|\|_______|\____/ /            \|_______|\|__|\|__|\|__|\|__|\|_______|\|__|\|__|\|__|
-                                 \|____|/                                                                    
- Created By Gaby Garcia
-  -->
