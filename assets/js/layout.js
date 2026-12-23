@@ -138,6 +138,17 @@
     });
   }
 
+  // Links to other sites open in a new tab. Pages of this site always use short addresses like
+  // work.html, so any full web address leads elsewhere. gallery.js calls this for its own links.
+  window.openOutsideLinksInNewTab = (root) => {
+    root.querySelectorAll('a[href^="http"]:not([target])').forEach((link) => {
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.insertAdjacentHTML("beforeend", '<span class="sr-only"> (opens in a new tab)</span>');
+    });
+  };
+
   renderHeader();
   renderFooter();
+  window.openOutsideLinksInNewTab(document);
 })();

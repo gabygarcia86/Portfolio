@@ -374,6 +374,7 @@
       return section;
     });
     workRoot.replaceChildren(...sections);
+    window.openOutsideLinksInNewTab(workRoot);
 
     const applyFilter = () => {
       const wanted = location.hash.slice(1);
