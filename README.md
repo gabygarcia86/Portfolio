@@ -1,6 +1,6 @@
 # Gaby Garcia's portfolio
 
-3D models, digital art, comics, graphic design, websites and games.
+Games, 3D models, digital art, comics, graphic design and websites.
 
 Live site: <https://gabygarcia86.github.io/Portfolio/>
 
