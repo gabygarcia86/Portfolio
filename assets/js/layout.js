@@ -110,7 +110,6 @@
             ${navLinks}
             <li><a href="${ARCADE_URL}">Gaby’s Arcade</a></li>
             <li><a href="https://www.linkedin.com/in/gabriel-garcia-a5341015">LinkedIn</a></li>
-            <li><a href="https://www.deviantart.com/3dgaby">DeviantArt</a></li>
           </ul>
         </nav>
         <p class="footer-copyright">© ${new Date().getFullYear()} Gabriel “Gaby” Garcia. Characters and brands shown belong to their owners.</p>
