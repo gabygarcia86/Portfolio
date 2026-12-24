@@ -1712,6 +1712,7 @@ body:has(.viewer[open]) {
   .resume-side .plain-list li {
     padding-block: 0;
     font-size: 8.8pt;
+    line-height: 1.36;
   }
 
   .plain-list li::before {
