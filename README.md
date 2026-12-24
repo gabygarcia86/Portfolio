@@ -29,6 +29,7 @@ Portfolio/
 │       ├── originals/    Full-size artwork, in a folder per type: 3d, 2d, comics, graphic-design…
 │       ├── web/          Small, fast copies in matching folders, written by the image tool
 │       ├── arcade/       Gaby's Arcade logo and game pictures
+│       ├── commercial/   Covers of the commercial games I worked on
 │       └── site/         Logo, portrait and the picture shown when the site is shared
 ├── icon/                 Site icons
 └── tools/build_images.py Makes the web-sized pictures

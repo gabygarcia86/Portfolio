@@ -89,7 +89,7 @@
       const count = make("span", "tile-count");
       count.innerHTML = `${icon("stack")}<span aria-hidden="true">${project.images.length}</span><span class="sr-only">${project.images.length} pictures</span>`;
       art.append(count);
-    } else if (project.href) {
+    } else if (project.href && project.badge !== false) {
       const badge = make("span", "tile-count tile-badge", "Play");
       badge.setAttribute("aria-hidden", "true");
       art.append(badge);

@@ -76,8 +76,6 @@ window.IMAGE_SIZES = {
   "comics/Spiderman Colors.jpg": {"slug": "comics/spiderman-colors", "width": 600, "height": 927, "copies": [480, 600]},
   "films/Mindtaker.jpg": {"slug": "films/mindtaker", "width": 167, "height": 250, "copies": [167]},
   "films/Recurring.jpg": {"slug": "films/recurring", "width": 167, "height": 250, "copies": [167]},
-  "games/American Pickers Game.jpg": {"slug": "games/american-pickers-game", "width": 316, "height": 250, "copies": [316]},
-  "games/Flower Farmer Game.png": {"slug": "games/flower-farmer-game", "width": 256, "height": 256, "copies": [256]},
   "graphic-design/birthday card avengers.jpg": {"slug": "graphic-design/birthday-card-avengers", "width": 600, "height": 600, "copies": [480, 600]},
   "graphic-design/birthday card batman.jpg": {"slug": "graphic-design/birthday-card-batman", "width": 600, "height": 600, "copies": [480, 600]},
   "graphic-design/birthday card big hero 6.jpg": {"slug": "graphic-design/birthday-card-big-hero-6", "width": 600, "height": 600, "copies": [480, 600]},
