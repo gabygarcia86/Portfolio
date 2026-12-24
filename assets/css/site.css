@@ -1325,6 +1325,11 @@ body:has(.viewer[open]) {
   gap: 24px;
 }
 
+.resume-summary {
+  max-width: 68ch;
+  margin-top: 16px;
+}
+
 .resume {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
@@ -1659,6 +1664,7 @@ body:has(.viewer[open]) {
   .site-header,
   .site-footer,
   .contact,
+  .sr-only,
   .no-print {
     display: none !important;
   }
@@ -1683,6 +1689,11 @@ body:has(.viewer[open]) {
   .page-lead {
     margin-top: 2px;
     font-size: 10.5pt;
+  }
+
+  .resume-summary {
+    max-width: none;
+    margin-top: 6px;
   }
 
   .resume {

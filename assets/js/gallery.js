@@ -89,7 +89,7 @@
       const count = make("span", "tile-count");
       count.innerHTML = `${icon("stack")}<span aria-hidden="true">${project.images.length}</span><span class="sr-only">${project.images.length} pictures</span>`;
       art.append(count);
-    } else if (project.href) {
+    } else if (project.href && project.badge !== false) {
       const badge = make("span", "tile-count tile-badge", "Play");
       badge.setAttribute("aria-hidden", "true");
       art.append(badge);
@@ -381,7 +381,10 @@
       const active = disciplines.some(({ id }) => id === wanted) ? wanted : "all";
 
       sections.forEach((section) => (section.hidden = active !== "all" && section.dataset.id !== active));
-      viewable = projects.filter((project) => project.images && (active === "all" || project.discipline === active));
+      viewable = disciplines
+        .filter(({ id }) => active === "all" || id === active)
+        .flatMap(({ id }) => inDiscipline(id))
+        .filter((project) => project.images);
 
       chips.querySelectorAll(".chip").forEach((chip) => {
         const current = chip.dataset.id === active;

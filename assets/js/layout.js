@@ -90,8 +90,8 @@
       `<section class="contact" aria-labelledby="contact-heading">
         <div class="contact-inner">
           <div>
-            <h2 id="contact-heading">Need something made?</h2>
-            <p>Tell me what you have in mind. Email is the best way to reach me.</p>
+            <h2 id="contact-heading">Let’s work together</h2>
+            <p>Have a project in mind? Email is the best way to reach me.</p>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary" href="mailto:${EMAIL}">${EMAIL}</a>
@@ -110,7 +110,6 @@
             ${navLinks}
             <li><a href="${ARCADE_URL}">Gaby’s Arcade</a></li>
             <li><a href="https://www.linkedin.com/in/gabriel-garcia-a5341015">LinkedIn</a></li>
-            <li><a href="https://www.deviantart.com/3dgaby">DeviantArt</a></li>
           </ul>
         </nav>
         <p class="footer-copyright">© ${new Date().getFullYear()} Gabriel “Gaby” Garcia. Characters and brands shown belong to their owners.</p>
