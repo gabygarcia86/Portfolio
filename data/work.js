@@ -26,7 +26,7 @@ window.PORTFOLIO = {
     {
       id: "games",
       title: "Games",
-      lead: "Commercial titles I made art for, and free browser games from my own Gaby’s Arcade. For the arcade I bring the ideas, art, animation and game design, and AI helps me wrangle the code.",
+      lead: "Free browser games and creative apps from my own Gaby’s Arcade. I bring the ideas, art, animation and game design, and AI helps me wrangle the code.",
       links: [{ label: "Visit Gaby’s Arcade", href: "https://gabygarcia86.github.io/GabysArcade/" }],
     },
     {
@@ -690,22 +690,6 @@ window.PORTFOLIO = {
     },
 
     /* GAMES */
-    {
-      id: "american-pickers",
-      discipline: "games",
-      title: "American Pickers",
-      note: "Textures, materials and 3D models. Virtual Prophecy Entertainment",
-      alt: "American Pickers: The Road Less Traveled game cover.",
-      images: ["games/American Pickers Game.jpg"],
-    },
-    {
-      id: "flower-farmer",
-      discipline: "games",
-      title: "Flower Farmer",
-      note: "Lead artist: mobile graphics and UI. Code4Mobile",
-      alt: "Flower Farmer game icon with a large blue daisy.",
-      images: ["games/Flower Farmer Game.png"],
-    },
     {
       id: "skateboard-ninjas-2",
       discipline: "games",
