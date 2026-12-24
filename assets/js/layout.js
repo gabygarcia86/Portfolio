@@ -90,8 +90,8 @@
       `<section class="contact" aria-labelledby="contact-heading">
         <div class="contact-inner">
           <div>
-            <h2 id="contact-heading">Need something made?</h2>
-            <p>Tell me what you have in mind. Email is the best way to reach me.</p>
+            <h2 id="contact-heading">Let’s work together</h2>
+            <p>Have a project in mind? Email is the best way to reach me.</p>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary" href="mailto:${EMAIL}">${EMAIL}</a>
