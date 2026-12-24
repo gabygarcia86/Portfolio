@@ -1664,6 +1664,7 @@ body:has(.viewer[open]) {
   .site-header,
   .site-footer,
   .contact,
+  .sr-only,
   .no-print {
     display: none !important;
   }
