@@ -381,7 +381,10 @@
       const active = disciplines.some(({ id }) => id === wanted) ? wanted : "all";
 
       sections.forEach((section) => (section.hidden = active !== "all" && section.dataset.id !== active));
-      viewable = projects.filter((project) => project.images && (active === "all" || project.discipline === active));
+      viewable = disciplines
+        .filter(({ id }) => active === "all" || id === active)
+        .flatMap(({ id }) => inDiscipline(id))
+        .filter((project) => project.images);
 
       chips.querySelectorAll(".chip").forEach((chip) => {
         const current = chip.dataset.id === active;

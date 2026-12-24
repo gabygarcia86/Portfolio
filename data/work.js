@@ -24,6 +24,12 @@
 window.PORTFOLIO = {
   disciplines: [
     {
+      id: "games",
+      title: "Games",
+      lead: "Commercial titles I made art for, and free browser games from my own Gaby’s Arcade. For the arcade I bring the ideas, art, animation and game design, and AI helps me wrangle the code.",
+      links: [{ label: "Visit Gaby’s Arcade", href: "https://gabygarcia86.github.io/GabysArcade/" }],
+    },
+    {
       id: "3d",
       title: "3D",
       lead: "High-poly models for printing, game-ready low-poly models, custom materials, texturing and Mental Ray rendering.",
@@ -49,12 +55,6 @@ window.PORTFOLIO = {
       id: "web",
       title: "Websites",
       lead: "Custom HTML and CSS sites built from scratch, plus WordPress setup and customization.",
-    },
-    {
-      id: "games",
-      title: "Games",
-      lead: "Commercial titles I made art for, and free browser games from my own Gaby’s Arcade. For the arcade I bring the ideas, art, animation and game design, and AI helps me wrangle the code.",
-      links: [{ label: "Visit Gaby’s Arcade", href: "https://gabygarcia86.github.io/GabysArcade/" }],
     },
   ],
 
