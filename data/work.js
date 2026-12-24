@@ -28,7 +28,7 @@ window.PORTFOLIO = {
       id: "games",
       title: "Games",
       lead: "Commercial slot games I worked on with five studios, plus free browser games and creative apps from my own Gaby’s Arcade. For the arcade, I lead the concept, art, animation and game design, with AI-assisted coding.",
-      links: [{ label: "Visit Gaby’s Arcade", href: "https://gabygarcia86.github.io/GabysArcade/" }],
+      links: [{ label: "Visit Gaby’s Arcade", href: "https://www.gabysarcade.com/" }],
     },
     {
       id: "3d",
@@ -891,7 +891,7 @@ window.PORTFOLIO = {
       note: "Endless 3D downhill runner",
       alt: "Cartoon ninja racing downhill on a skateboard.",
       art: "arcade/skateboard-ninjas-2.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/games/skateboard_ninjas_2/",
+      href: "https://www.gabysarcade.com/games/skateboard_ninjas_2/",
     },
     {
       id: "skyline-slinger",
@@ -900,7 +900,7 @@ window.PORTFOLIO = {
       note: "Rooftop swinging platformer",
       alt: "Cartoon boy swinging between skyscrapers.",
       art: "arcade/skyline-slinger.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/games/skyline_slinger/",
+      href: "https://www.gabysarcade.com/games/skyline_slinger/",
     },
     {
       id: "latke-toss",
@@ -909,7 +909,7 @@ window.PORTFOLIO = {
       note: "60-second 3D Hanukkah challenge",
       alt: "Smiling cartoon latke leaping toward a pot of bubbling oil beside a menorah and a dreidel.",
       art: "arcade/latke-toss.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/games/latke_toss/",
+      href: "https://www.gabysarcade.com/games/latke_toss/",
     },
     {
       id: "galactic-squadron",
@@ -918,7 +918,7 @@ window.PORTFOLIO = {
       note: "Arcade space shooter",
       alt: "Starfighter firing at a formation of enemy ships.",
       art: "arcade/galactic-squadron.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/games/galactic_squadron/",
+      href: "https://www.gabysarcade.com/games/galactic_squadron/",
     },
     {
       id: "3d-wonder-studio",
@@ -927,7 +927,7 @@ window.PORTFOLIO = {
       note: "App: 3D sculpting, painting and export",
       alt: "Friendly green one-eyed monster next to paints and 3D shapes.",
       art: "arcade/3d-wonder-studio.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/apps/3D_wonder_studio/",
+      href: "https://www.gabysarcade.com/apps/3D_wonder_studio/",
     },
     {
       id: "comic-book-studio",
@@ -936,7 +936,7 @@ window.PORTFOLIO = {
       note: "App: comic book creator",
       alt: "Comic panels with a superhero, speech bubbles, ink and a brush.",
       art: "arcade/comic-book-studio.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/apps/comic_book_studio/",
+      href: "https://www.gabysarcade.com/apps/comic_book_studio/",
     },
     {
       id: "gabys-animation-studio",
@@ -945,7 +945,7 @@ window.PORTFOLIO = {
       note: "App: frame-by-frame animation",
       alt: "Cartoon girl drawing next to a strip of animation frames.",
       art: "arcade/gabys-animation-studio.webp",
-      href: "https://gabygarcia86.github.io/GabysArcade/apps/gabys_animation_studio/",
+      href: "https://www.gabysarcade.com/apps/gabys_animation_studio/",
     },
   ],
 };

@@ -1,7 +1,7 @@
 /* Builds the header, contact band and footer used on every page, so they live in one place. */
 (function () {
   const EMAIL = "Gabriel.E.Garcia@hotmail.com";
-  const ARCADE_URL = "https://gabygarcia86.github.io/GabysArcade/";
+  const ARCADE_URL = "https://www.gabysarcade.com/";
 
   const NAV_ITEMS = [
     { id: "home", label: "Home", href: "index.html" },

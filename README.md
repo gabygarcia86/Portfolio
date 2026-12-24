@@ -4,7 +4,7 @@ Games, 3D models, digital art, comics, graphic design and websites.
 
 Live site: <https://gabygarcia86.github.io/Portfolio/>
 
-It's a static site with no framework and no build step, built the same way as [Gaby's Arcade](https://github.com/gabygarcia86/GabysArcade). Edit a file, push, and the change goes live.
+It's a static site with no framework and no build step, built the same way as [Gaby's Arcade](https://www.gabysarcade.com/) ([code](https://github.com/gabygarcia86/GabysArcade)). Edit a file, push, and the change goes live.
 
 ## Folders
 
